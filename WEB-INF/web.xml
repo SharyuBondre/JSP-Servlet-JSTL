@@ -4,6 +4,7 @@
         <servlet-class>com.example.ItemServlet</servlet-class>
     </servlet>
 
+
     <servlet-mapping>
         <servlet-name>ItemServlet</servlet-name>
         <url-pattern>/items</url-pattern>

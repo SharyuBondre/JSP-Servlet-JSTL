@@ -10,6 +10,7 @@ public class ItemServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
+
         // Create a sample list of items
         List<String> items = new ArrayList<>();
         items.add("Laptop");
